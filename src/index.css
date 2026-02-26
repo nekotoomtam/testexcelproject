@@ -1,0 +1,182 @@
+:root {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  line-height: 1.4;
+  font-weight: 400;
+  color: #1f2937;
+  background: #eef2ff;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+}
+
+.battle-page {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 24px 16px 40px;
+}
+
+h1 {
+  margin-top: 0;
+  margin-bottom: 16px;
+}
+
+.panel {
+  background: #ffffff;
+  border: 1px solid #d8dee9;
+  border-radius: 12px;
+  padding: 16px;
+  margin-bottom: 14px;
+}
+
+.panel h2 {
+  margin-top: 0;
+  margin-bottom: 10px;
+  font-size: 1.1rem;
+}
+
+.hud-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 8px 16px;
+}
+
+.hud-grid p {
+  margin: 0;
+}
+
+.slots-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
+  gap: 10px;
+}
+
+.slot {
+  border: 1px solid #d9dfeb;
+  border-radius: 10px;
+  padding: 10px;
+  background: #f8f9fc;
+}
+
+.active-slot {
+  border-color: #2563eb;
+  box-shadow: 0 0 0 2px #dbeafe;
+}
+
+.intent-grid .slot {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  min-height: 74px;
+}
+
+.slot-label {
+  font-size: 0.8rem;
+  color: #506176;
+  margin-bottom: 4px;
+}
+
+.slot-cost {
+  margin: 0 0 6px 0;
+  font-size: 0.82rem;
+  color: #55657a;
+}
+
+.character-card {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  cursor: pointer;
+}
+
+.character-card input {
+  margin-bottom: 6px;
+}
+
+.selected {
+  margin-top: 0;
+  margin-bottom: 8px;
+}
+
+.action-row {
+  display: flex;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+
+button {
+  border: 1px solid #9ea8b8;
+  background: #ffffff;
+  border-radius: 8px;
+  padding: 6px 10px;
+  cursor: pointer;
+}
+
+button:hover:not(:disabled) {
+  background: #f0f4ff;
+}
+
+button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.selected-btn {
+  border-color: #2563eb;
+  background: #dbeafe;
+}
+
+.controls {
+  margin-top: 12px;
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.secondary {
+  background: #f4f7fb;
+}
+
+.log-box {
+  min-height: 120px;
+  border: 1px dashed #c7ced9;
+  border-radius: 8px;
+  padding: 10px;
+  background: #fbfcfe;
+}
+
+.log-box ul {
+  margin: 0;
+  padding-left: 18px;
+}
+
+.subtle {
+  color: #566579;
+}
+
+.overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(17, 24, 39, 0.6);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 16px;
+}
+
+.overlay-card {
+  width: min(360px, 100%);
+  background: #ffffff;
+  border-radius: 12px;
+  padding: 20px;
+  border: 1px solid #d7deea;
+  text-align: center;
+}
+
+.overlay-card h2 {
+  margin-top: 0;
+}
